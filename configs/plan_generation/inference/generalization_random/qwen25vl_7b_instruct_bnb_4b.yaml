@@ -1,0 +1,37 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/plan_generation
+
+# make inference with fine-tuned model
+mode: inference
+debug: False
+
+DATASET:
+    # List of dataset paths for random generalization
+    # Should match the datasets used during fine-tuning
+    dataset_paths: 
+        # - ${base_dirs.data}/boil_water/generate_all_sub_state_action_sequences/v13_154006
+        # - ${base_dirs.data}/boil_water/generate_all_sub_state_action_sequences/v14_154001
+        - ${base_dirs.data}/boil_water/experiments/test_planner_world_v0/generate_all_sub_state_action_sequences/v13_154006
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: random  # Use same random split as during fine-tuning
+    train_ratio: 0.9  # Should match the ratio used during fine-tuning
+    random_seed: 42  # Should match the seed used during fine-tuning
+    save_dir: ${experiment_dir}/generalization_random/train_test_split
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen2.5-VL-7B-Instruct-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+        max_seq_length: 12288
+    # Path to the fine-tuned checkpoint
+    # sft_checkpoint_path: ${experiment_dir}/generalization_random/EXPERIMENT_DIR/sft_outputs
+    sft_checkpoint_path: null
+    device: 0
+    verbose: True
+
+INFERENCE:
+    retry_times: 3
+    verbose: True

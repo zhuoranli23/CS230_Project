@@ -1,0 +1,60 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/predicate_classification
+
+# Visualization mode - analyze per-predicate performance and create visualizations
+mode: visualization
+debug: False
+
+DATASET:
+    # List of predicate directories of different environments
+    predicate_dir: 
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_normalized
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_normalized_ing
+        - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_unified
+    verbose: True
+    # Clustering file is not used in visualization mode
+    clustering_file: ${experiment_dir}/generalization_semantic/semantic_clusters.json
+
+# TRAIN_TEST_SPLIT is not used in visualization mode
+TRAIN_TEST_SPLIT:
+    generalization_type: ""
+    train_ratio: 0.9
+    random_seed: 42
+    save_dir: ""
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen2.5-VL-7B-Instruct-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+    
+    # Optional: Path to SFT checkpoint containing LoRA adapters
+    # If specified, will load LoRA adapters from this checkpoint
+    # Example: ${experiment_dir}/generalization_random/v3_120000_123456_random_1epoch/sft_outputs/checkpoint-final
+    # sft_checkpoint_path: ${experiment_dir}/v8_093320_907843_random_6epoch/sft_outputs/checkpoint-558
+    # sft_checkpoint_path: ${experiment_dir}/v10_093409_914806_random_6epoch/sft_outputs/checkpoint-558
+    # sft_checkpoint_path: null
+    # sft_checkpoint_path: ${experiment_dir}/v11_103401_820769_random_6epoch/sft_outputs/checkpoint-522
+    sft_checkpoint_path: ${experiment_dir}/v12_081959_547866_random_6epoch/sft_outputs/checkpoint-498
+    device: 0
+    verbose: True
+
+INFERENCE:
+    retry_times: 3
+    verbose: True
+    
+    # Evaluation method for visualization: "fine_tuned" or "gpt4"
+    # "fine_tuned": Use the fine-tuned Qwen VLM model (default, requires MODEL section)
+    # "gpt4": Use GPT for evaluation (requires engine parameter)
+    evaluation_method: fine_tuned
+    
+    # GPT engine to use when evaluation_method is "gpt4"
+    # Common options: "gpt-4o", "o3", "gpt-4o-mini"
+    # This parameter is ignored when evaluation_method is "fine_tuned"
+    # engine: gpt-4o
+    
+    # Note: Visualization mode automatically saves:
+    # 1. predicate_accuracies.json - JSON file with per-predicate accuracy data
+    # 2. predicate_accuracy_histogram.png - Histogram plot (requires matplotlib)
+    # 3. high_accuracy_predicates/ and low_accuracy_predicates/ folders with failed examples

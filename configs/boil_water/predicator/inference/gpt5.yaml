@@ -1,0 +1,25 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/predicate_classification
+
+# make inference or finetune
+mode: inference_gpt4
+debug: False
+
+DATASET:
+    # List of predicate directories of different environments
+    predicate_dir: 
+        - ${base_dirs.data}/boil_water/predicates_manual_annotation_temporal_segmentation_gemini_3_fps_20_hierarchical_semantic_operators_gpt5
+    verbose: True
+
+
+TRAIN_TEST_SPLIT:
+    generalization_type: random  
+    train_ratio: 0.95
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_random/train_test_split
+
+
+INFERENCE:
+    engine: gpt-5
+    retry_times: 10
+    verbose: True

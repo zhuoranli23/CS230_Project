@@ -1,0 +1,24 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/plan_generation
+
+# make inference with GPT-4o baseline
+mode: inference_gpt4o
+debug: False
+
+DATASET:
+    # Can be one or multiple datasets
+    dataset_paths: 
+        - ${base_dirs.data}/boil_water/experiments/planner_sft_data_generation/generate_all_sub_state_action_sequences_belief_predictor_gpt/v21_021333
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: withheld  # Use specifid task ids for testing, use other task ids for training
+    validation_task_ids: ["IMG_0027", "IMG_0029", "IMG_0031", "IMG_9611", "IMG_9615", "IMG_9617", "IMG_9512", "IMG_9513", "IMG_9514"]
+    test_task_ids: ["IMG_0027", "IMG_0029", "IMG_0031", "IMG_9611", "IMG_9615", "IMG_9617", "IMG_9512", "IMG_9513", "IMG_9514"]
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_withheld/train_test_split
+
+INFERENCE:
+    engine: gpt-5.4
+    retry_times: 10
+    verbose: True

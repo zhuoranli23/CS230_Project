@@ -1,0 +1,31 @@
+backend:
+  task_domain_name: clean_up_kitchen
+  base_cfg_path: configs/base_ec2.yaml
+
+  # Intuitive planning uses the shared state predicate predictor plus a planner.
+  # predictor_cfg_path: configs/clean_up_kitchen/online_planning/predicator/qwen3vl_8b_instruct_bnb_4b.yaml
+  # sft_predictor_checkpoint_path: /path/to/data/clean_up_kitchen/model_checkpoints/predicate_classification
+  predictor_cfg_path: configs/clean_up_kitchen/online_planning/predicator/gpt5.yaml
+  sft_predictor_checkpoint_path: null
+
+  planner_cfg_path: configs/clean_up_kitchen/online_planning/planner/qwen3vl_8b_instruct_bnb_4b.yaml
+  sft_planner_checkpoint_path: /path/to/data/clean_up_kitchen/model_checkpoints/intuitiveplanning_history_false_new_action_sequence
+  # sft_planner_checkpoint_path: /path/to/data/clean_up_kitchen/model_checkpoints/intuitiveplanning_history_false_planner_world_model_goal_from_action_sequence
+
+  output_dir: /path/to/workspace/integrated_online_planning
+  data_dir: /path/to/data/clean_up_kitchen
+  operator_version_name: operators_gpt5
+
+  planner_type: intuitiveplanning
+  is_baseline: false
+  use_action_history: false
+  planner_world_model: true
+
+  goal_from_action_sequence: true
+  goal_from_state_summary: false
+  language_goal: null
+
+server:
+  host: 0.0.0.0
+  port: 8000
+  rephrase_engine: gpt-5.5

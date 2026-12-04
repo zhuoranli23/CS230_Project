@@ -1,0 +1,98 @@
+random_seed: 42
+# New Strategy: withhold all shared-fridge food + condiment plans (Methods 3, 5, 8).
+experiment_dir: ${base_dirs.data}/clean_up_kitchen/experiments/plan_generation/new_strategy_compositional
+
+# make inference or finetune
+mode: finetune
+debug: False
+
+DATASET:
+    # Can be one or multiple datasets
+    dataset_paths:
+        - ${base_dirs.data}/clean_up_kitchen/experiments/typed_bimanual_planner_finetuning_32_videos_v1/sub_sequences
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: withheld
+    # Validation and test intentionally contain the same complete videos.
+    validation_task_ids: [
+        'IMG_5113', 'IMG_5122', 'IMG_5123', 'IMG_5124',  # Method 3
+        'IMG_5149', 'IMG_5151', 'IMG_5156', 'IMG_5160',  # Method 5
+        'IMG_5196', 'IMG_5197', 'IMG_5202', 'IMG_5209'  # Method 8
+    ]
+    test_task_ids: [
+        'IMG_5113', 'IMG_5122', 'IMG_5123', 'IMG_5124',  # Method 3
+        'IMG_5149', 'IMG_5151', 'IMG_5156', 'IMG_5160',  # Method 5
+        'IMG_5196', 'IMG_5197', 'IMG_5202', 'IMG_5209'  # Method 8
+    ]
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_withheld/train_test_split
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+        max_seq_length: 16384
+
+    # device: 0
+    verbose: True
+
+FINETUNE:
+    finetune_vision_layers: True
+    finetune_language_layers: True
+    finetune_attention_modules: True
+    finetune_mlp_modules: True
+    r: 16
+    lora_alpha: 16
+    lora_dropout: 0
+    bias: none
+    random_state: 3407
+    use_rslora: False
+    loftq_config: None
+    max_seq_length: 16384
+    use_gradient_checkpointing: unsloth
+
+SFT:
+    per_device_train_batch_size: 1
+    gradient_accumulation_steps: 16
+    warmup_ratio: 0.1
+    # warmup_ratio: 0.03
+    num_train_epochs: 12
+    learning_rate: 2e-4
+    # learning_rate: 1e-4
+    logging_steps: 1
+    optim: adamw_8bit
+    weight_decay: 0.01
+    lr_scheduler_type: linear
+    seed: ${random_seed}
+    output_dir:
+    report_to: wandb
+    run_name:
+    max_grad_norm: 0.5
+    ###########
+    eval_strategy: "steps"
+    eval_steps: 0.01
+    per_device_eval_batch_size: 1
+    eval_accumulation_steps: 16
+
+    save_strategy: "steps"
+    save_steps: 0.01
+    save_total_limit: 3
+
+    load_best_model_at_end: True
+    metric_for_best_model: "eval_loss"
+    greater_is_better: False
+    ###########
+    remove_unused_columns: False
+    dataset_text_field: ""
+    dataset_kwargs:
+        skip_prepare_dataset: True
+    dataset_num_proc: 16
+    dataloader_num_workers: 8
+    dataloader_pin_memory: True
+    max_length: 16384
+    
+INFERENCE:
+    retry_times: 5
+    verbose: True

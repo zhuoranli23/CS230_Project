@@ -1,0 +1,20 @@
+random_seed: 42
+
+mode: inference
+debug: False
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+        max_seq_length: 16384
+
+    # Path to the fine-tuned checkpoint
+    sft_checkpoint_path: null
+    # device: 0
+    verbose: True
+
+INFERENCE:
+    retry_times: 10
+    verbose: True

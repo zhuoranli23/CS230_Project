@@ -1,0 +1,25 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/plan_generation
+
+# make inference with GPT-4o baseline
+mode: inference_gpt4o
+debug: False
+
+DATASET:
+    # List of dataset paths for random generalization
+    # Can be one or multiple datasets
+    dataset_paths: 
+        # - ${base_dirs.data}/boil_water/experiments/test_planner_world_v0/generate_all_sub_state_action_sequences/v13_154006
+        - ${base_dirs.data}/boil_water/experiments/test_planner_world_v0/generate_all_sub_state_action_sequences/v13_154006
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: random  # Use random split within each task folder
+    train_ratio: 0.9  # 80% for training, 20% for testing within each task
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_random/train_test_split
+
+INFERENCE:
+    engine: gpt-4o
+    retry_times: 3
+    verbose: True

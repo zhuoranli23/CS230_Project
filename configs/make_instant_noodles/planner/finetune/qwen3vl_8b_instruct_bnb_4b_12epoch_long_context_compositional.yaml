@@ -1,0 +1,88 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/make_instant_noodles/experiments/plan_generation
+
+# make inference or finetune
+mode: finetune
+debug: False
+
+DATASET:
+    # Can be one or multiple datasets
+    dataset_paths: 
+        - ${base_dirs.data}/make_instant_noodles/experiments/planner_sft_data_generation/generate_all_sub_state_action_sequences_belief_predictor_gpt/finalized_version
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: withheld  # Use specifid task ids for testing, use other task ids for training
+    validation_task_ids: ['IMG_3808', 'IMG_3811', 'IMG_3812', 'IMG_3813', 'IMG_3814', 'IMG_3815', 'IMG_3817', 'IMG_3823', 'IMG_3824', 'IMG_3828', 'IMG_3832', 'IMG_3833', 'IMG_3834', 'IMG_3839', 'IMG_3843', 'IMG_3844', 'IMG_3847', 'IMG_3848', 'IMG_3851', 'IMG_3852', 'IMG_3853', 'IMG_3855', 'IMG_3859', 'IMG_3892', 'IMG_3896', 'IMG_3899', 'IMG_3901', 'IMG_3910', 'IMG_3911', 'IMG_3912', 'IMG_3913']
+    test_task_ids: ['IMG_3808', 'IMG_3811', 'IMG_3812', 'IMG_3813', 'IMG_3814', 'IMG_3815', 'IMG_3817', 'IMG_3823', 'IMG_3824', 'IMG_3828', 'IMG_3832', 'IMG_3833', 'IMG_3834', 'IMG_3839', 'IMG_3843', 'IMG_3844', 'IMG_3847', 'IMG_3848', 'IMG_3851', 'IMG_3852', 'IMG_3853', 'IMG_3855', 'IMG_3859', 'IMG_3892', 'IMG_3896', 'IMG_3899', 'IMG_3901', 'IMG_3910', 'IMG_3911', 'IMG_3912', 'IMG_3913']
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_withheld/train_test_split
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+        max_seq_length: 16384
+
+    # device: 0
+    verbose: True
+
+FINETUNE:
+    finetune_vision_layers: True
+    finetune_language_layers: True
+    finetune_attention_modules: True
+    finetune_mlp_modules: True
+    r: 16
+    lora_alpha: 16
+    lora_dropout: 0
+    bias: none
+    random_state: 3407
+    use_rslora: False
+    loftq_config: None
+    max_seq_length: 16384
+    use_gradient_checkpointing: unsloth
+
+SFT:
+    per_device_train_batch_size: 1
+    gradient_accumulation_steps: 16
+    warmup_ratio: 0.1
+    # warmup_ratio: 0.03
+    num_train_epochs: 12
+    learning_rate: 2e-4
+    # learning_rate: 1e-4
+    logging_steps: 1
+    optim: adamw_8bit
+    weight_decay: 0.01
+    lr_scheduler_type: linear
+    seed: ${random_seed}
+    output_dir:
+    report_to: wandb
+    run_name:
+    max_grad_norm: 0.5
+    ###########
+    eval_strategy: "steps"
+    eval_steps: 0.01
+    per_device_eval_batch_size: 1
+    eval_accumulation_steps: 16
+
+    save_strategy: "steps"
+    save_steps: 0.01
+    save_total_limit: 3
+
+    load_best_model_at_end: True
+    metric_for_best_model: "eval_loss"
+    greater_is_better: False
+    ###########
+    remove_unused_columns: False
+    dataset_text_field: ""
+    dataset_kwargs:
+        skip_prepare_dataset: True
+    dataset_num_proc: 16
+    dataloader_num_workers: 8
+    dataloader_pin_memory: True
+    max_length: 16384
+    
+INFERENCE:
+    retry_times: 5
+    verbose: True

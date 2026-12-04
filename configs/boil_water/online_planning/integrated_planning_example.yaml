@@ -1,0 +1,33 @@
+backend:
+  task_domain_name: boil_water
+  base_cfg_path: configs/base.yaml
+
+  # Intuitive planner uses both predicate predictor and planner.
+  # For baseline planner, set is_baseline: true and predictor_cfg_path: null.
+  predictor_cfg_path: configs/boil_water/online_planning/predicator/qwen3vl_8b_instruct_bnb_4b.yaml
+  sft_predictor_checkpoint_path: null
+
+  planner_cfg_path: configs/boil_water/online_planning/planner/qwen3vl_8b_instruct_bnb_4b.yaml
+  sft_planner_checkpoint_path: /path/to/planner/sft_outputs/checkpoint-XXX
+
+  # All paths must exist on the local EC2 instance. S3 paths are intentionally
+  # not supported by the runtime server.
+  output_dir: /path/to/paw_data/boil_water/experiments/integrated_online_planning
+  data_dir: /path/to/paw_data/boil_water/collection_c
+  operator_version_name: operators_gpt4o
+
+  planner_type: intuitiveplanning
+  is_baseline: false
+  use_action_history: true
+  planner_world_model: false
+
+  goal_from_action_sequence: false
+  goal_from_state_summary: true
+  language_goal: null
+
+server:
+  host: 0.0.0.0
+  port: 8000
+  # Uploaded observations are decoded as RGB at their original captured size.
+  # No image resizing is performed before planner inference.
+  rephrase_engine: gpt-4o

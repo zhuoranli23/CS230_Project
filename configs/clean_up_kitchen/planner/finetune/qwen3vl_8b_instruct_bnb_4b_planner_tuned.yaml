@@ -1,0 +1,96 @@
+random_seed: 42
+# New Action Sequence: withhold all videos from Methods 4 and 6.
+experiment_dir: ${base_dirs.data}/clean_up_kitchen/experiments/plan_generation/new_action_sequence
+
+# make inference or finetune
+mode: finetune
+debug: False
+
+DATASET:
+    # Can be one or multiple datasets
+    dataset_paths:
+        - ${base_dirs.data}/clean_up_kitchen/experiments/typed_bimanual_planner_finetuning_32_videos_v1/sub_sequences
+    verbose: True
+
+TRAIN_TEST_SPLIT:
+    generalization_type: withheld
+    # Validation and test intentionally contain the same complete videos.
+    validation_task_ids: [
+        'IMG_5133', 'IMG_5134', 'IMG_5136', 'IMG_5137',  # Method 4
+        'IMG_5167', 'IMG_5168', 'IMG_5173', 'IMG_5176'  # Method 6
+    ]
+    test_task_ids: [
+        'IMG_5133', 'IMG_5134', 'IMG_5136', 'IMG_5137',  # Method 4
+        'IMG_5167', 'IMG_5168', 'IMG_5173', 'IMG_5176'  # Method 6
+    ]
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_withheld/train_test_split
+
+MODEL:
+    unsloth_model_cfg:
+        model_name: unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit
+        load_in_4bit: True
+        use_gradient_checkpointing: unsloth
+        max_seq_length: 16384
+
+    # device: 0
+    verbose: True
+
+FINETUNE:
+    finetune_vision_layers: True
+    finetune_language_layers: True
+    finetune_attention_modules: True
+    finetune_mlp_modules: True
+    r: 16
+    lora_alpha: 16
+    lora_dropout: 0.05
+    bias: none
+    random_state: 3407
+    use_rslora: False
+    loftq_config: None
+    max_seq_length: 16384
+    use_gradient_checkpointing: unsloth
+
+SFT:
+    per_device_train_batch_size: 1
+    gradient_accumulation_steps: 8
+    warmup_ratio: 0.03
+    num_train_epochs: 6
+    learning_rate: 1e-4
+    logging_steps: 1
+    optim: adamw_8bit
+    weight_decay: 0.001
+    lr_scheduler_type: cosine
+    seed: ${random_seed}
+    output_dir:
+    report_to: wandb
+    run_name:
+    max_grad_norm: 0.5
+    ###########
+    eval_strategy: "steps"
+    eval_steps: 0.05
+    per_device_eval_batch_size: 1
+    eval_accumulation_steps: 16
+
+    save_strategy: "steps"
+    save_steps: 0.05
+    save_total_limit: 2
+
+    load_best_model_at_end: True
+    metric_for_best_model: "eval_loss"
+    greater_is_better: False
+    early_stopping_patience: 5
+    early_stopping_threshold: 0.0002
+    ###########
+    remove_unused_columns: False
+    dataset_text_field: ""
+    dataset_kwargs:
+        skip_prepare_dataset: True
+    dataset_num_proc: 16
+    dataloader_num_workers: 8
+    dataloader_pin_memory: True
+    max_length: 16384
+
+INFERENCE:
+    retry_times: 5
+    verbose: True

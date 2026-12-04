@@ -1,0 +1,31 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/boil_water/experiments/predicate_classification
+
+# Visualization mode using GPT for evaluation
+mode: visualization
+debug: False
+
+DATASET:
+    # List of predicate directories of different environments
+    predicate_dir: 
+        - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_unified
+    verbose: True
+    # Clustering file is not used in visualization mode
+    clustering_file: ${experiment_dir}/generalization_semantic/semantic_clusters.json
+
+INFERENCE:
+    retry_times: 3
+    verbose: True
+    
+    # Use GPT for visualization evaluation
+    evaluation_method: gpt4
+    
+    # GPT engine to use for evaluation
+    # Options: "gpt-4o", "o3", "gpt-4o-mini", "gpt-4-turbo"
+    # engine: gpt-4o
+    engine: gpt-5.2
+    
+    # Note: Visualization mode automatically saves:
+    # 1. predicate_accuracies.json - JSON file with per-predicate accuracy data
+    # 2. predicate_accuracy_histogram.png - Histogram plot (requires matplotlib)
+    # 3. high_accuracy_predicates/ and low_accuracy_predicates/ folders with failed examples

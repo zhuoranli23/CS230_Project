@@ -1,0 +1,33 @@
+random_seed: 42
+# experiment_dir: ${base_dirs.data}/boil_water/experiments/predicate_classification
+experiment_dir: ${base_dirs.data}/boil_water/experiments/predicate_classification
+
+# make inference or finetune
+mode: inference_gpt4
+debug: False
+
+DATASET:
+    # List of predicate directories of different environments
+    # For environment generalization, the last environment will be used for testing, others for training
+    predicate_dir: 
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_normalized
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_normalized_ing
+        # - ${base_dirs.data}/boil_water/collection_c/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt4o_unified
+        - ${base_dirs.data}/boil_water/predicates_manual_annotation_temporal_segmentation_gemini_2.5_fps_20_hierarchical_semantic_operators_gpt5
+    verbose: True
+    # Path to save/load semantic clustering results for reproducibility (only used with semantic generalization)
+    clustering_file: ${experiment_dir}/generalization_semantic/semantic_clusters.json
+
+
+TRAIN_TEST_SPLIT:
+    generalization_type: random  # Use environment-based generalization
+    train_ratio: 0.85  # Not used for environment generalization, but kept for compatibility
+    random_seed: 42
+    save_dir: ${experiment_dir}/generalization_random/train_test_split
+
+
+INFERENCE:
+    engine: gpt-5
+    retry_times: 3
+    verbose: True

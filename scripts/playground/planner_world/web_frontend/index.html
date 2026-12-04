@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PAW Planning Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css?v={{STATIC_VERSION}}" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">PAW Online Planning</p>
+        <h1>Kitchen Task Planning Assistant</h1>
+        <p class="subtitle">
+          Capture the current scene, get the next action, and use feedback to replan when needed.
+        </p>
+      </header>
+
+      <section class="card task-card">
+        <label for="goalInput">Task goal</label>
+        <textarea id="goalInput" rows="2" placeholder="Example: Prepare hot water using the kettle."></textarea>
+        <div class="row">
+          <button id="startTaskBtn" class="primary">Start / Reset Task</button>
+          <button id="refreshBtn" class="secondary">Sync Backend Status</button>
+        </div>
+        <p id="taskStatus" class="status-text">Enter a task goal to begin.</p>
+        <p class="hint">Sync Backend Status manually reloads backend state, current action, and belief state without changing the planner.</p>
+      </section>
+
+      <section class="card camera-card">
+        <div class="section-heading">
+          <h2>Live Camera</h2>
+          <span id="cameraStatus" class="pill">not started</span>
+        </div>
+        <video id="cameraVideo" autoplay playsinline muted></video>
+        <canvas id="cameraCanvas" hidden></canvas>
+        <img id="imagePreview" alt="Captured observation preview" />
+        <input id="fileInput" type="file" accept="image/*" capture="environment" />
+        <div class="row">
+          <button id="enableCameraBtn" class="secondary">Enable Camera</button>
+          <button id="captureBtn" class="secondary">Capture Image</button>
+        </div>
+        <p class="hint">On EC2, mobile live camera requires HTTPS. File upload fallback is always available.</p>
+      </section>
+
+      <section id="beliefCard" class="card belief-card hidden">
+        <div class="section-heading">
+          <h2>Planner Belief State</h2>
+          <span id="beliefCount" class="pill">0 predicates</span>
+        </div>
+        <div id="beliefState" class="belief-list empty">Belief state will appear after initial observation.</div>
+      </section>
+
+      <section class="card planning-card">
+        <div class="section-heading">
+          <h2>Planning Area</h2>
+          <div class="pill-row">
+            <span id="stepNumber" class="pill step-pill">Step 0</span>
+            <span id="backendState" class="pill">unknown</span>
+          </div>
+        </div>
+
+        <div id="actionPanel" class="action-panel">
+          <p class="label">Proposed action</p>
+          <p id="actionName" class="action-name">No action proposed yet.</p>
+          <div id="infoQuestionBox" class="info-box hidden">
+            <p class="label">Information-gathering question</p>
+            <p id="infoQuestion"></p>
+          </div>
+        </div>
+
+        <div id="groundTruthBox" class="ground-truth hidden">
+          <label for="groundTruthSelect">Ground truth for previous information-gathering action</label>
+          <select id="groundTruthSelect">
+            <option value="">Select yes/no</option>
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+
+        <div class="row stack-mobile">
+          <button id="observeBtn" class="primary">Submit Observation</button>
+          <button id="planBtn" class="primary">Plan Next Action</button>
+        </div>
+
+        <details class="reject-box">
+          <summary>Reject proposed action and replan</summary>
+          <label for="rejectReason">Reason / instruction</label>
+          <textarea id="rejectReason" rows="3" placeholder="Explain why the proposed action is not feasible or desired."></textarea>
+          <button id="replanBtn" class="danger">Replan With Feedback</button>
+        </details>
+
+        <div id="actionHistoryPanel" class="action-history-panel hidden">
+          <div class="section-heading compact">
+            <h3>Executed Action History</h3>
+            <span id="actionHistoryCount" class="pill">0 actions</span>
+          </div>
+          <div id="actionHistoryList" class="action-history-list empty">No executed actions yet.</div>
+        </div>
+
+        <div class="complete-box">
+          <button id="taskCompleteBtn" class="secondary">Task Complete / Start New Task</button>
+        </div>
+      </section>
+
+      <section class="card log-card">
+        <h2>System Messages</h2>
+        <div id="messageLog" class="message-log"></div>
+      </section>
+    </main>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+    <script src="/static/app.js?v={{STATIC_VERSION}}"></script>
+  </body>
+</html>

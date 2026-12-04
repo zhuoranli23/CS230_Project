@@ -1,0 +1,9 @@
+random_seed: 42
+
+mode: inference_gpt4
+debug: False
+
+INFERENCE:
+    engine: gpt-5.4-mini
+    retry_times: 10
+    verbose: True

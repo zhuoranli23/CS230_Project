@@ -1,0 +1,16 @@
+random_seed: 42
+experiment_dir: ${base_dirs.data}/collection_b/experiments/domain_generation
+override_experiment_dir: ${base_dirs.data}/collection_b/experiments/domain_generation/v2_test
+
+debug: False
+
+DATA:
+    base_dir: ${base_dirs.data}/collection_b
+    regex_pattern: "*_processed"
+    frame_file_prefix: "left"
+
+TEMPORAL_SEGMENTATION:
+    VISUALIZATION:
+        segment_name: semantic_segmentation
+        fps: 20
+        processed: True

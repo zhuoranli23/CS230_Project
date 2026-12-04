@@ -1,0 +1,2192 @@
+{
+    "The bowl is not placed on the microwave's turntable.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The bowl is placed on the microwave's turntable.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave door is open.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave door is not closed.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The cabinet door is closed.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The cabinet door is not open.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is closed.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not open.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right arm is now positioned near the desk area.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right arm is no longer positioned away from the desk area.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot isn't on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is no longer on the counter.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet is turned off.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is not turned on.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is no longer holding the pot.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand has let go of the pot.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is free to operate the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from operating the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not unprepared for subsequent actions.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand remains ready for subsequent actions.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The wall socket is available for plugging.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The wall socket is not unavailable for plugging.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle cap is secured on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle cap is not loose on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle can now receive electricity for operation.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle cannot receive electricity to operate.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer holding the kettle lid.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The right hand is now free of the kettle lid.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The right hand is free from holding or interacting with objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand isn't occupied with holding or interacting with objects.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not touching the microwave handle anymore.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is no longer in contact with the microwave handle.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle is under running water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not under running water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle isn't sealed with the cap.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle is sealed with the cap.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is not touching the stove knob anymore.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is no longer in contact with the stove knob.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet is no longer allowing water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is not letting water flow anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot isn't destabilized by the water flow.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is stabilized under the water flow.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The pot is on a reachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not on an unreachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is now outside the microwave.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The bowl is no longer inside the microwave.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The pot is not still in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is no longer in the sink.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet is on and dispensing water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is off and not dispensing water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer holding the cap.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand has let go of the cap.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to move without object interaction.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand cannot interact with an object as it moves freely.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave door must be open.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave door must not be closed.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is filled with water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not filled with water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "Water flow from the faucet is stopped.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "Water does not flow from the faucet.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle is configured to heat water to the specified temperature.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not configured to heat water to the specified temperature.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is available to interact with the microwave handle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not unavailable to interact with the microwave handle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The lid is placed on the pot.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The lid is not off the pot.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is placed on a heating element or stove.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not placed on either a heating element or a stove.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the pot is empty of water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the pot does not contain water.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The state of whether the pot contains water is no longer unknown.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known whether the pot contains water or not.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to manipulate objects.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted in manipulating objects.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The right hand is free after placing the water bottle on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not engaged after setting the water bottle on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is placed on its power base.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not placed on its power base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is off, preventing water from flowing.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet is on, allowing water to flow.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle is unable to operate without electricity.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is inside the microwave.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The bowl is not outside the microwave.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The workspace around the kettle is clear for movement.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The workspace around the kettle is not cluttered or restricted for movement.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the stove is not ready for use.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the stove is ready for use.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle base is plugged in is no longer unknown.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known whether the kettle base is plugged in.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave completes its heating cycle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave does not complete its heating cycle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand has let go of the lid.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is no longer holding the lid.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "It is not unknown that the kettle base is plugged in.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the kettle base is plugged in.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water bottle is not ready to pour.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water bottle is ready to pour.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water bottle cap is no longer secured on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle cap is now loose on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is reachable by the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is not out of reach for the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to hold and manipulate the lid.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from holding and manipulating the lid.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle has been correctly positioned under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle hasn't been incorrectly positioned under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle contains water is no longer unknown.": {
+        "all_examples": 18,
+        "positive_examples": 0,
+        "negative_examples": 18
+    },
+    "The state of whether the kettle contains water is now known.": {
+        "all_examples": 18,
+        "positive_examples": 0,
+        "negative_examples": 18
+    },
+    "The pot is not filled with water.": {
+        "all_examples": 18,
+        "positive_examples": 6,
+        "negative_examples": 12
+    },
+    "The pot is filled with water.": {
+        "all_examples": 18,
+        "positive_examples": 12,
+        "negative_examples": 6
+    },
+    "The faucet water flow is stopped.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet isn't allowing water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not holding the kettle anymore.": {
+        "all_examples": 24,
+        "positive_examples": 12,
+        "negative_examples": 12
+    },
+    "The right hand is no longer holding the kettle.": {
+        "all_examples": 24,
+        "positive_examples": 12,
+        "negative_examples": 12
+    },
+    "The lid is available and not currently covering the pot.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The lid is not unavailable or currently covering the pot.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave door is not open.": {
+        "all_examples": 30,
+        "positive_examples": 12,
+        "negative_examples": 18
+    },
+    "The microwave door is closed.": {
+        "all_examples": 30,
+        "positive_examples": 18,
+        "negative_examples": 12
+    },
+    "The microwave's interior state is now known.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave's interior state is no longer unknown.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is no longer holding the kettle handle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not holding the kettle handle anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is placed on a reachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not placed on an unreachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is running.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet isn't off.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not sitting on the power base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is seated on the power base.": {
+        "all_examples": 18,
+        "positive_examples": 12,
+        "negative_examples": 6
+    },
+    "The pot is placed on the stove burner.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is not placed on the stove burner.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is placed on the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle lid is not placed on the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is not on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is on the counter.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water in the bowl inside the microwave is not heated.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water in the bowl inside the microwave is heated.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand maintains contact with the kettle handle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand does not lose contact with the kettle handle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not positioned over the desk anymore.": {
+        "all_examples": 18,
+        "positive_examples": 18,
+        "negative_examples": 0
+    },
+    "The right hand is no longer positioned over the desk.": {
+        "all_examples": 36,
+        "positive_examples": 18,
+        "negative_examples": 18
+    },
+    "The lid is not placed on the pot.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave power button is accessible.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave power button is not inaccessible.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave interior is not inaccessible.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave interior is accessible.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet is currently open, allowing water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is not closed, so water is flowing.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to move and not interacting with the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is neither restricted nor in contact with the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the phone displays the correct time is no longer unknown.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the phone displays the correct time is now known.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle does not contain much water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle contains less water.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is not touching the cabinet door anymore.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is no longer in contact with the cabinet door.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The hand is inactive in the workspace area.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The hand is no longer active in the workspace area.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave does not fail to complete its heating cycle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is placed on a stable surface to receive water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is not placed on an unstable surface to receive water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl does not contain water.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The bowl contains water.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The pot is inside the sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not outside the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is moved freely away from the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not constrained near the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to grasp the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from grasping the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle is not unsealed, because of the cap.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is turned on.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is placed in the sink.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The pot is in the sink under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot isn't under the faucet in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is no longer on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is not on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is placed on the base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not placed on the base.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is no longer in the sink.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The hand is free to move.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The hand is not restricted from moving.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The lid is not being held by the right hand anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet handle is not set to allow water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet handle is positioned to turn off water flow.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is free to grip and secure objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from gripping and securing objects.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle does not contain as much water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water in the bowl inside the microwave is not unheated.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave starts its operation.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave does not start its operation.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is no longer unknown that the stove is ready for use.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known whether the cabinet is empty or not.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The state of whether the cabinet is empty is no longer unknown.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave is powered and functional.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave is neither powered nor functional.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle handle is not held by the right hand anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the kettle contains water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the kettle does not lack water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is now away from the desk.": {
+        "all_examples": 18,
+        "positive_examples": 0,
+        "negative_examples": 18
+    },
+    "The state of whether the stove is ready for use is no longer unknown.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known whether the stove is ready for use.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the cabinet is empty is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is not known if the cabinet is empty.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The cabinet is known to contain a bowl.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is not known that the cabinet contains a bowl.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the cabinet is not empty.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the cabinet has something in it.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is plugged in and powered.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not plugged in or not powered.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is configured to start heating at the set temperature.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not configured to begin heating at any temperature other than the one set.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet handle is not in a position to turn on the water flow.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle is plugged into a power source is no longer unknown.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle is plugged into a power source is now known.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is no longer on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle is placed on a reachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle is not placed on an unreachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is available to hold the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is unavailable to hold the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer gripping the cap.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl isn't on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The stove knob is reachable and intact.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The stove knob is either out of reach or damaged.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer holding the pot handle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not still holding the pot handle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The phone is in view with a visible display.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The phone is not out of view, nor does it have an invisible display.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not ready to interact with objects in the kitchen.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is ready to interact with objects in the kitchen.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle lid is no longer off the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is now placed on the kettle.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The faucet handle is accessible by the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet handle is not out of reach for the right hand.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The kettle does not fill with water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle becomes filled with water.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "It is now known that the cabinet contains something.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is running with water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is not running with water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not configured to start heating at the set temperature.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is free to interact with objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from interacting with objects.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right arm has stopped engaging with either the kettle or its base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right arm is no longer interacting with the kettle or its base.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle is not disconnected from a power source.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is connected to a power source.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water bottle contains water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle does not contain water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is held by the right hand.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The kettle is not held by the right hand.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The right hand is free to grasp and manipulate objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from manipulating and grasping objects.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle's water level increases to the desired amount during the waiting period.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle's water level does not increase to the desired amount during the waiting period.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand isn't occupied once the water bottle is placed on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave's interior state is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave's interior state is not known.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is not placed elsewhere other than on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is placed on the counter.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right burner is ignited.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right burner is not ignited.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the kettle does not contain water.": {
+        "all_examples": 24,
+        "positive_examples": 12,
+        "negative_examples": 12
+    },
+    "The kettle is accessible for inspection.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not inaccessible for inspection.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The contents of the bowl are not being heated.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The contents of the bowl are being heated.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "Water flows from the faucet.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The water bottle cap is loose on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet handle is accessible.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The faucet handle is not inaccessible.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The user intends to conclude interaction with the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The user does not intend to continue interacting with the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not unprepared for future object interaction.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is ready for future object interaction.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is not restricted near the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not interacting with any object.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is interacting with no object.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is no longer unknown that the microwave is empty.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "It is now known that the microwave is empty.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is free to move without any object interaction.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted by any object interaction.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The top of the water bottle is accessible.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The top of the water bottle is not inaccessible.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot begins to fill with water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot does not remain empty.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is located in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is not located in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer touching the kettle base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is no longer in contact with the kettle base.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is free to grasp and move objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted in grasping and moving objects.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right arm is not engaging with the kettle or its base anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle base is plugged in is now known.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is placed under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not placed under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle does not become filled with water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is within the cabinet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is not outside of the cabinet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is no longer holding any objects.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is empty now.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not holding the pot handle.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is holding the pot handle.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is free to manipulate the control panel.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from manipulating the control panel.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not performing any other task.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is idle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle is open, with the cap removed.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The water bottle is not closed, as it doesn't have its cap on.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle is placed on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle is not placed on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is free to grasp objects.": {
+        "all_examples": 72,
+        "positive_examples": 72,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted in its ability to hold objects.": {
+        "all_examples": 72,
+        "positive_examples": 0,
+        "negative_examples": 72
+    },
+    "The faucet is turned on, allowing water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is not turned off, preventing water from flowing.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The state of whether the kettle contains water is unknown.": {
+        "all_examples": 18,
+        "positive_examples": 18,
+        "negative_examples": 0
+    },
+    "It is unclear if the kettle has any water in it.": {
+        "all_examples": 18,
+        "positive_examples": 0,
+        "negative_examples": 18
+    },
+    "It is now known whether the cabinet is empty.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is now away from the faucet handle.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The right hand is no longer in contact with the faucet handle.": {
+        "all_examples": 24,
+        "positive_examples": 12,
+        "negative_examples": 12
+    },
+    "The kettle lid is held by the right hand or is within reach.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is neither held by the right hand nor within reach.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is not destabilized by the water flow.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not in the sink anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right arm is not engaged in the task.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right arm is free and transitioned out of task engagement.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The microwave is actively heating the contents.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave is not actively heating the contents.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is positioned over or near the desk.": {
+        "all_examples": 18,
+        "positive_examples": 18,
+        "negative_examples": 0
+    },
+    "The right hand is neither over nor near the desk.": {
+        "all_examples": 18,
+        "positive_examples": 0,
+        "negative_examples": 18
+    },
+    "The kettle is positioned to be held under the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not positioned away from the faucet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle handle is no longer held by the right hand.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is not holding the pot handle anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is accessible for the right hand to grasp.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bowl is not difficult for the right hand to grasp.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl isn't on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not placed in the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not prepared for future object interaction.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the kettle is plugged into a power source is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It's unclear if the kettle is plugged into a power source.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The microwave handle is reachable.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The microwave handle is not out of reach.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the stove is ready for use is now known.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known whether the pot contains water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not unprepared for further actions.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not holding the kettle lid anymore.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The pot is not uncovered by the lid.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is covered by the lid.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The kettle isn't off the power base.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The right hand remains unoccupied and the user transitions away from the kitchen area.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not occupied as the user moves away from the kitchen area.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is free to interact with the stove knob.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from interacting with the stove knob.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle's water level does not rise to the desired amount during the waiting period.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right arm is no longer away from the desk area.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now clear that the kettle is not connected to a power source.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the kettle is not plugged into a power source.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The power base is available and unobstructed.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The power base is either unavailable or obstructed.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The state of whether the pot contains water is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is not known if the pot contains water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is turned on and water flows from it.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is not turned on, so no water flows from it.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is no longer in the cabinet.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is not in the cabinet anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the phone displays the correct time.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the phone does not display the wrong time.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The stove is powered and ready for operation.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The stove is not unpowered or unprepared for operation.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The power base is plugged in and powered.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The power base is not unplugged or powerless.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet handle is reachable by the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is not on the kettle.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "There is an unobstructed path from the desk area to the kitchen area.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "There isn't a blocked path from the desk area to the kitchen area.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not touching the kettle base anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The cabinet door is open.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The cabinet door is not closed.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The state of whether the phone displays the correct time is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is unclear whether the phone shows the correct time.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The path between the counter and the sink is unobstructed.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The path between the counter and the sink is not blocked.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl is not placed on the counter.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not positioned outside the kitchen area.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The right hand is positioned in the kitchen area.": {
+        "all_examples": 12,
+        "positive_examples": 6,
+        "negative_examples": 6
+    },
+    "The pot is not outside of the sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is on a reachable surface.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lid is not out of reach.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is not allowing water to flow.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is accessible to the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not out of reach for the right hand.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is placed in a reachable and open position for inspection.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is not placed in an inaccessible or closed position for inspection.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right arm is free to move.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right arm is not restricted in movement.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now clear that the pot isn't filled with water.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand isn't holding the kettle handle anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is not on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The bowl isn't in the cabinet anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet handle is reachable.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet handle is out of reach.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The water bottle cap is not on the bottle.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The bottle does not have its cap on.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the kettle is empty.": {
+        "all_examples": 12,
+        "positive_examples": 12,
+        "negative_examples": 0
+    },
+    "The right arm is neither restrained nor involved in the task.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle power cord is reachable and free to be plugged.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle power cord is not out of reach or unable to be plugged in.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is filled with water and has the lid on it.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle is either not filled with water or doesn't have the lid on it.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the kettle is empty of water.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The kettle is not designed to heat water to an unspecified temperature.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is not unknown that the phone displays the correct time.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is now known that the kettle is unplugged.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The faucet is currently turned on.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The faucet is not currently turned on.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not poised to engage with objects in the kitchen.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not unplugged from a power source.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The right hand is not touching the faucet handle.": {
+        "all_examples": 12,
+        "positive_examples": 0,
+        "negative_examples": 12
+    },
+    "The faucet has stopped letting water flow.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The state of whether the stove is ready for use is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is unclear if the stove is ready for use.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The cabinet is closed.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The cabinet isn't open.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle is not covered by a lid.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The kettle lacks a lid.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is not uncovered.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot does not start to fill with water.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "Whether the kettle contains water is now known.": {
+        "all_examples": 18,
+        "positive_examples": 18,
+        "negative_examples": 0
+    },
+    "The right hand is not occupied, and the user doesn't stay in the kitchen area.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is free to interact with the kettle base.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The right hand is not restricted from interacting with the kettle base.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The kettle isn't on the counter anymore.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The state of whether the kettle base is plugged in is unknown.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "It is not known if the kettle base is plugged in.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is placed in a sink.": {
+        "all_examples": 6,
+        "positive_examples": 6,
+        "negative_examples": 0
+    },
+    "The pot is not placed outside a sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "The pot is out of the sink.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    },
+    "It is now known that the kettle base is not unplugged.": {
+        "all_examples": 6,
+        "positive_examples": 0,
+        "negative_examples": 6
+    }
+}
