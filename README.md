@@ -30,7 +30,7 @@ Set `OPENAI_API_KEY` and `GEMINI_API_KEY` in the environment for the correspondi
      --output-dir "$PAW_DATA_DIR/planner_supervision" --task-goal "Heat water."
    ```
 
-3. **Fine-tune the planner.** Set `base_dirs.data` in `configs/base.yaml` to the domain directory used above. The course example applies the selected LoRA and SFT hyperparameters to an 80/10/10 planning-example split. The splitter shuffles examples within each source task, so integer counts depend on group size. Archived domain configs include different held-out protocols, some with shared validation and test video IDs.
+3. **Fine-tune the planner.** Set `base_dirs.data` in `configs/base.yaml` to the domain directory used above. The course example splits the generated planning examples into 80% for training, 10% for validation, and 10% for testing. It uses the selected LoRA and SFT hyperparameters for fine-tuning. The splitter shuffles examples within each source task, so integer counts depend on group size.
 
    ```sh
    python scripts/playground/finetune_unsloth_planner_pretraining.py \
